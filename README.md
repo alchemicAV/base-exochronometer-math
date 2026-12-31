@@ -9,3 +9,7 @@ Usage:
 
 Pure Python standard library — no third-party imports. Constants and formulas
 match the Exochronometer app.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
